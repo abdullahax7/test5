@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  },
+  "categories": [
+    "Antenna",
+    "Audio IC",
+    "Back Cover",
+    "Battery",
+    "Charging Port",
+    "Display",
+    "Fingerprint Sensor",
+    "Frame & Housing",
+    "Front Camera",
+    "Front Glass",
+    "Gyroscope / Accelerometer",
+    "Microphones",
+    "Power IC / PMIC",
+    "Proximity / Light Sensors",
+    "RAM / DRAM",
+    "Rear Camera",
+    "RF / Baseband / Wi-Fi IC",
+    "Side Buttons (Power, Volume, Mute)",
+    "SIM Tray & Slot",
+    "Speakers",
+    "Storage (eMMC / UFS / NAND)",
+    "Touchscreen Digitizer",
+    "Vibration Motor"
+  ],
+  "brands": [
+    "Apple",
+    "Generic",
+    "Huawei",
+    "Infinix",
+    "Motorola",
+    "Nokia",
+    "OnePlus",
+    "Oppo",
+    "Realme",
+    "Samsung",
+    "Tecno",
+    "Vivo",
+    "Xiaomi"
+  ],
+  "inventory": [
+    {
+      "id": "e56f81d3-aee1-45b3-abf9-0259f5edf51b",
+      "name": "223",
+      "sku": "23",
+      "category": "Battery",
+      "brand": "OnePlus",
+      "cost_price": 123,
+      "sale_price": 123,
+      "stock": 123,
+      "low_stock_threshold": 5,
+      "compatibility": [
+        "123"
+      ],
+      "last_updated": "2025-08-21T18:23:22.121Z"
+    },
+    {
+      "id": "seed-ip13-d1",
+      "name": "iPhone 13 Display (OEM)",
+      "sku": "IP13-DSP-OEM",
+      "category": "Displays",
+      "brand": "Apple",
+      "cost_price": 28000,
+      "sale_price": 35000,
+      "stock": 4,
+      "low_stock_threshold": 2,
+      "compatibility": [
+        "iPhone 13"
+      ],
+      "last_updated": "2025-01-10T10:00:00.000Z"
+    },
+    {
+      "id": "seed-s21-batt",
+      "name": "Samsung Galaxy S21 Battery",
+      "sku": "SMG-S21-BATT",
+      "category": "Batteries",
+      "brand": "Samsung",
+      "cost_price": 9000,
+      "sale_price": 12500,
+      "stock": 12,
+      "low_stock_threshold": 3,
+      "compatibility": [
+        "Galaxy S21",
+        "Galaxy S21 5G"
+      ],
+      "last_updated": "2025-01-12T12:00:00.000Z"
+    },
+    {
+      "id": "seed-25w-chg",
+      "name": "Fast Charger 25W (Type-C)",
+      "sku": "GEN-CHG-25W",
+      "category": "Chargers",
+      "brand": "Generic",
+      "cost_price": 1200,
+      "sale_price": 2200,
+      "stock": 35,
+      "low_stock_threshold": 8,
+      "compatibility": [
+        "Universal",
+        "Galaxy S Series",
+        "iPhone 15"
+      ],
+      "last_updated": "2025-01-15T15:30:00.000Z"
+    }
+  ]
+}
